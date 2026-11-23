@@ -89,6 +89,18 @@ export const CATALOGO: CursoCatalogo[] = [
     courseId: 15,
     disponivel: true,
   },
+  // Curso privado (liberado por pessoa), courseId de produção = 16.
+  {
+    slug: "engenharia-software-ia",
+    titulo: "Engenharia de Software com IA",
+    subtitulo: "Estudo pessoal — de quem usa IA a quem revisa o que a IA faz",
+    descricao:
+      "Fundamentos do dia a dia do engenheiro com IA: Git, branch, pull request, revisão de diff e testes, tratando a IA como colega cujo trabalho se confere antes de aceitar.",
+    tom: "pedra",
+    categoria: "Estudos pessoais",
+    courseId: 16,
+    disponivel: true,
+  },
   {
     slug: "redes-cameras",
     titulo: "Redes e Câmeras — Do IP ao Streaming",
